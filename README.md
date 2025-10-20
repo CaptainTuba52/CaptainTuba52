@@ -1,4 +1,14 @@
-## Hi there 👋
+# About me
+
+## I'm currently working on...
+# getting through life.
+# finishing my degree.
+# being awesome.
+
+## My coding style is...
+# whatever works.
+# comments? Nah.
+# I can't read my own code.
 
 <!--
 **CaptainTuba52/CaptainTuba52** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
